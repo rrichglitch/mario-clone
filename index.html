@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#5c94fc">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Mario Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <div id="hud">
+      <div class="hud-item"><span class="label">MARIO</span><span id="score">000000</span></div>
+      <div class="hud-item"><span class="label">COINS</span><span id="coins">×00</span></div>
+      <div class="hud-item"><span class="label">WORLD</span><span id="world">1-1</span></div>
+      <div class="hud-item"><span class="label">TIME</span><span id="time">400</span></div>
+      <div class="hud-item"><span class="label">LIVES</span><span id="lives">×03</span></div>
+    </div>
+    <div id="stage">
+      <canvas id="game" width="960" height="540"></canvas>
+      <div id="overlay" class="show">
+        <div class="card">
+          <h1 id="title">SUPER MARIO</h1>
+          <p id="subtitle">A canvas clone of World 1-1</p>
+          <button id="startBtn" type="button">START</button>
+          <p class="controls-hint"><b>Desktop:</b> ←/→ move · Space jump · Z run<br><b>Mobile:</b> on-screen buttons</p>
+        </div>
+      </div>
+      <div id="touch">
+        <div class="touch-group left">
+          <button class="ctrl" data-key="ArrowLeft" aria-label="left">◀</button>
+          <button class="ctrl" data-key="ArrowRight" aria-label="right">▶</button>
+        </div>
+        <div class="touch-group right">
+          <button class="ctrl run" data-key="KeyZ" aria-label="run">RUN</button>
+          <button class="ctrl jump" data-key="Space" aria-label="jump">JUMP</button>
+        </div>
+      </div>
+      <div id="rotate-hint">
+        <div class="rotate-card">↻ Rotate to landscape for the best experience</div>
+      </div>
+    </div>
+    <p class="footer">A clone of the original Mario. No assets are used from the original game — all graphics are drawn with canvas primitives.</p>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

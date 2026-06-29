@@ -1,0 +1,8 @@
+node_modules/
+package.json
+package-lock.json
+_test.js
+_render.js
+_realbrowser.js
+/tmp/
+*.png
